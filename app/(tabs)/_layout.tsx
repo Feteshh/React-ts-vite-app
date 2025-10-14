@@ -27,8 +27,15 @@ export default function TabLayout() {
         name="explore"
         options={{
           title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color}/>,
         }}
+      />
+      <Tabs.Screen 
+      name="practise"
+      options={{
+        title: 'Practise',
+        tabBarIcon: ({ color }) => <IconSymbol size={28} name="chevron.left.forwardslash.chevron.right" color={color}/>,
+      }}
       />
     </Tabs>
   );
